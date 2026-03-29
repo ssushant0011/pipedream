@@ -24,7 +24,7 @@
     "chalk": "^5.3.0",
     "jest": "^29.7.0",
     "lint-staged": "^15.2.7",
-    "next": "^14.2.5",
+    "next": "^15.5.14",
     "nextra": "^3",
     "nextra-theme-docs": "^3",
     "prismjs": "^1.30.0",
